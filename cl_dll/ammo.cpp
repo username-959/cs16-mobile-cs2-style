@@ -302,10 +302,10 @@ int CHudAmmo::Init(void)
 	gWR.Init();
 	gHR.Init();
 
-	xhair_enable = CVAR_CREATE( "xhair_enable", "0", FCVAR_ARCHIVE );
-	xhair_gap = CVAR_CREATE( "xhair_gap", "0", FCVAR_ARCHIVE );
-	xhair_size = CVAR_CREATE( "xhair_size", "4", FCVAR_ARCHIVE );
-	xhair_thick = CVAR_CREATE( "xhair_thick", "0", FCVAR_ARCHIVE );
+	xhair_enable = CVAR_CREATE( "xhair_enable", "1", FCVAR_ARCHIVE );
+	xhair_gap = CVAR_CREATE( "xhair_gap", "2", FCVAR_ARCHIVE );
+	xhair_size = CVAR_CREATE( "xhair_size", "5", FCVAR_ARCHIVE );
+	xhair_thick = CVAR_CREATE( "xhair_thick", "1", FCVAR_ARCHIVE );
 	xhair_pad = CVAR_CREATE( "xhair_pad", "0", FCVAR_ARCHIVE );
 	xhair_dot = CVAR_CREATE( "xhair_dot", "0", FCVAR_ARCHIVE );
 	xhair_t = CVAR_CREATE( "xhair_t", "0", FCVAR_ARCHIVE );

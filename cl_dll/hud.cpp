@@ -326,22 +326,22 @@ void CHud :: Init( void )
 	cscl_mapprefix = CVAR_CREATE( "cscl_mapprefix", "", 0 );
 	cscl_currentmoney = CVAR_CREATE( "cscl_currentmoney", "0", 0 );
 	CVAR_CREATE( "teammenu_showscores", "0", FCVAR_ARCHIVE );
-	CVAR_CREATE( "menu_bg_fill", "0", FCVAR_ARCHIVE );
+	CVAR_CREATE( "menu_bg_fill", "1", FCVAR_ARCHIVE );
 	CVAR_CREATE( "buymenu_stayon", "0", FCVAR_ARCHIVE );
 
 	hud_textmode = CVAR_CREATE( "hud_textmode", "0", FCVAR_ARCHIVE );
 	hud_colored  = CVAR_CREATE( "hud_colored", "0", FCVAR_ARCHIVE );
 	cl_righthand = CVAR_CREATE( "cl_righthand", "1", FCVAR_ARCHIVE );
-	cl_weather   = CVAR_CREATE( "cl_weather", "1", FCVAR_ARCHIVE );
+	cl_weather   = CVAR_CREATE( "cl_weather", "0", FCVAR_ARCHIVE );
 	cl_minmodels = CVAR_CREATE( "cl_minmodels", "0", FCVAR_ARCHIVE );
 	cl_min_t     = CVAR_CREATE( "cl_min_t", "1", FCVAR_ARCHIVE );
 	cl_min_ct    = CVAR_CREATE( "cl_min_ct", "2", FCVAR_ARCHIVE );
 	default_fov  = CVAR_CREATE( "default_fov", "90", 0 );
 	m_pCvarDraw  = CVAR_CREATE( "hud_draw", "1", FCVAR_ARCHIVE );
-	fastsprites  = CVAR_CREATE( "fastsprites", "0", FCVAR_ARCHIVE );
+	fastsprites  = CVAR_CREATE( "fastsprites", "1", FCVAR_ARCHIVE );
 	cl_gunsmoke  = CVAR_CREATE( "cl_gunsmoke", "0", FCVAR_ARCHIVE );
-	cl_weapon_sparks = CVAR_CREATE( "cl_weapon_sparks", "1", FCVAR_ARCHIVE );
-	cl_weapon_wallpuff = CVAR_CREATE( "cl_weapon_wallpuff", "1", FCVAR_ARCHIVE );
+	cl_weapon_sparks = CVAR_CREATE( "cl_weapon_sparks", "0", FCVAR_ARCHIVE );
+	cl_weapon_wallpuff = CVAR_CREATE( "cl_weapon_wallpuff", "0", FCVAR_ARCHIVE );
 	zoom_sens_ratio = CVAR_CREATE( "zoom_sensitivity_ratio", "1.2", 0 );
 
 	cl_charset = gEngfuncs.pfnGetCvarPointer( "cl_charset" );
@@ -353,7 +353,7 @@ void CHud :: Init( void )
 	m_pShowMoney = CVAR_CREATE( "scoreboard_showmoney", "1", FCVAR_ARCHIVE );
 
 	// The cvar was taken from the OpenAG client
-	m_pCvarColor = CVAR_CREATE( "hud_color", "255 160 0", FCVAR_ARCHIVE );
+	m_pCvarColor = CVAR_CREATE( "hud_color", "235 240 245", FCVAR_ARCHIVE );
 
 	if ( gEngfuncs.pfnGetCvarFloat( "developer" ) > 0.0f )
 	{
